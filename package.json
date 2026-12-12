@@ -51,7 +51,7 @@
 		"styled-components": "6.7.0",
 		"workbox-build": "7.4.1",
 		"workbox-strategies": "^7.0.0",
-		"yargs": "18.2.0"
+		"yargs": "18.2.1"
 	},
 	"packageManager": "yarn@4.19.0"
 }
