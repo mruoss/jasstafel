@@ -56,7 +56,7 @@ const RAW_RUNTIME_STATE =
           ["react-dom", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:19.3.1"],\
           ["react-is", "npm:19.3.1"],\
           ["react-konva", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:19.3.2"],\
-          ["react-redux", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:9.3.2"],\
+          ["react-redux", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:9.3.3"],\
           ["redux", "npm:5.0.1"],\
           ["redux-undo", "npm:1.1.0"],\
           ["reselect", "npm:5.4.0"],\
@@ -5707,7 +5707,7 @@ const RAW_RUNTIME_STATE =
           ["react-dom", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:19.3.1"],\
           ["react-is", "npm:19.3.1"],\
           ["react-konva", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:19.3.2"],\
-          ["react-redux", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:9.3.2"],\
+          ["react-redux", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:9.3.3"],\
           ["redux", "npm:5.0.1"],\
           ["redux-undo", "npm:1.1.0"],\
           ["reselect", "npm:5.4.0"],\
@@ -6586,20 +6586,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["react-redux", [\
-      ["npm:9.3.2", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/react-redux-npm-9.3.2-292e3efbdc-10c0.zip/node_modules/react-redux/",\
+      ["npm:9.3.3", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/react-redux-npm-9.3.3-7208ed35cc-10c0.zip/node_modules/react-redux/",\
         "packageDependencies": [\
-          ["react-redux", "npm:9.3.2"]\
+          ["react-redux", "npm:9.3.3"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:9.3.2", {\
-        "packageLocation": "./.yarn/__virtual__/react-redux-virtual-7eff8c37b7/7/runner/cache/others/berry/cache/react-redux-npm-9.3.2-292e3efbdc-10c0.zip/node_modules/react-redux/",\
+      ["virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:9.3.3", {\
+        "packageLocation": "./.yarn/__virtual__/react-redux-virtual-f4ba071ccb/7/runner/cache/others/berry/cache/react-redux-npm-9.3.3-7208ed35cc-10c0.zip/node_modules/react-redux/",\
         "packageDependencies": [\
           ["@types/react", null],\
           ["@types/redux", null],\
           ["react", "npm:19.3.1"],\
-          ["react-redux", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:9.3.2"],\
+          ["react-redux", "virtual:126c49bd835c575c9fff9c580c6b1abc8379bae340cd78dc1695b128b6c332b11345f2cd0b8fe575a809a83d8a9dc51f697c8786b658110bb1c87df5ff56f4d4#npm:9.3.3"],\
           ["redux", "npm:5.0.1"]\
         ],\
         "packagePeers": [\
