@@ -2542,9 +2542,9 @@ __metadata:
   linkType: hard
 
 "date-and-time@npm:^4.0.0":
-  version: 4.9.1
-  resolution: "date-and-time@npm:4.9.1"
-  checksum: 10c0/180c84d28ad1684ab37ad89c5e033076af3b0ab2c4eecdfa950d19acbcc9cbaf73379728d18ddbab52048a80704442e7d38eaea58abb8bcaa46e373cb9ac67d2
+  version: 4.9.2
+  resolution: "date-and-time@npm:4.9.2"
+  checksum: 10c0/b8b58fa91f269269caa86c998874423727f5e9b99a4b7ed4a8964e252091f583208dd2936b0f9311c374a516d90556c8e3f8d19b5114613d162b58afd2010398
   languageName: node
   linkType: hard
 
